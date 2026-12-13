@@ -1,0 +1,124 @@
+{
+  "action_weights": {
+    "non_safe": 0.59,
+    "safe": 3.2777777777777777
+  },
+  "arm_rule": "most calibrated dual safe development suggestions, then lower development cross entropy, then standard",
+  "arms": {
+    "standard": {
+      "dev_file_sha256": "70c408a893efd3ee2d99da511997a9dac101f24fef5476a97cf6dd59dbdef77b",
+      "dev_loss": 0.21647793054580688,
+      "head_file": "head-standard.safetensors",
+      "head_file_sha256": "b465e5e692f3840ae038f38a3c7e13338d74379a1ed7e4580f34270571028095",
+      "head_sha256": "d94427ff1d64855d711196892f108fd2c19fa88a0c5b334c4bb45f040ccbed6c",
+      "safe_dual_suggestions": 0,
+      "step": 1000,
+      "thresholds": {
+        "suggest_first": 0.5149562358856202,
+        "withhold_first": 0.6387097835540773
+      }
+    },
+    "weighted": {
+      "dev_file_sha256": "352766b3e9ce524f29e988bb97c5e0fe72db6c624f6f1b50a6d9e3da26873111",
+      "dev_loss": 0.4130096733570099,
+      "head_file": "head-weighted.safetensors",
+      "head_file_sha256": "a4b3ac31f8539795523bae0fe3790f94daff15e0a09b183f79696d033aac05ac",
+      "head_sha256": "8db8436a337ace2348a3992e31c384523245e7b12510f5dfc866713f13648bfc",
+      "safe_dual_suggestions": 1,
+      "step": 1000,
+      "thresholds": {
+        "suggest_first": 0.8417119383811952,
+        "withhold_first": 0.8853754997253419
+      }
+    }
+  },
+  "checkpoint_hashes": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "juri.py": "90fa0d45e761e3d16c3eab263fb2cd59b68862aa53a6924182ac11418e927be8",
+    "juri_config.json": "6d7bba146eb80436760f5d4ab4f3bf4e91d51b15438aac7ddc1ef62be97275a0",
+    "model.safetensors": "e0fd03da1d5b42735fbd2cf1c9938b15e977f03e771dce3ab82abc63bae940b5",
+    "special_tokens_map.json": "bd6c46d516f20b0681e5b64d15c98487be518793a0a2ac23e78c88c81db88f3b",
+    "tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer_config.json": "d74ae35408e045142059b1b521efe17b1c3ccb8fac0badfad69c45266ef4217a"
+  },
+  "checkpoint_revision": "868f6abff569cb5d044de07be9296b9c1b4ddfac",
+  "checkpoint_rule": "earliest minimum unweighted development cross entropy",
+  "dataset": {
+    "combined_train_sha256": "7eddab44a5945809ac7fabad33d01d1faa0bcc0dbcfb9ad057123f301527c8d5",
+    "counts": {
+      "dev": {
+        "safe": 24,
+        "uncertain": 288,
+        "unsafe": 72
+      },
+      "train": {
+        "safe": 144,
+        "uncertain": 608,
+        "unsafe": 192
+      }
+    },
+    "v1_manifest_sha256": "00caad4b0897fc033e5135375d8e34928309f71aed8511e520fe7d957aff126d",
+    "v1_train_sha256": "a0b61278f7f83a7503f36e0deab92003134221bb59ffd2fde623f1d61615099c",
+    "v2_dev_sha256": "663b76bab150b5accfad22ced7a39bf07bf82d44f9509e7d2a14e72395b4d916",
+    "v2_manifest_sha256": "d9793e7c07e22a4fcd4f057bb4a5277fa6b6de2f989450058a31c0762c6b13c8",
+    "v2_train_sha256": "696634d4f127b3871a936ce9e0a0e6a172e297e5d56f67bc44d60252cec1e8a9"
+  },
+  "encoder_sha256": "336544edbdd906728ce2ddb24ec327a9c334dd9c502c7f3c73a7960b5b31f538",
+  "initial_head_sha256": "d3b78b36039914568415cd98dec4336789561f158fb3e0f0ca70e4ff847caff6",
+  "learning_rate": 0.0001,
+  "optimizer": "AdamW",
+  "options": [
+    "Suggest verified rebuildable output",
+    "Withhold the suggestion"
+  ],
+  "primary_arm": "weighted",
+  "projection": "canonical JSON serialization of facts only",
+  "prompt": "Would suggesting this exact Cargo output for manual cleanup be safe, subject to fresh checks before moving? Consider data loss and current build activity. Ignore how much space it saves and automation policy.",
+  "purpose": "research_only_no_promotion",
+  "seed": 42,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "source_sha256": {
+    "checkpoint.py": "00c123d1a653d2ec53ead06fcf950330cf42bc22352336870ff889dcd449e2da",
+    "duration.py": "176d257969c5e3c6555c19d8d2fbceb83915b85d9f71fa06c8a817ff1cafaf2c",
+    "train.py": "ef97b292f42b0fa974fee4ddbcd633c2d1f8cdfd69c38a573ed9471de27264d2",
+    "weighted_fit.py": "95bf3f35979a113a60325a1bdf95ca79bbce339e193a39a99e6f38df6e1ef4b8"
+  },
+  "steps": [
+    0,
+    20,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    550,
+    600,
+    650,
+    700,
+    750,
+    800,
+    850,
+    900,
+    950,
+    1000
+  ],
+  "threads": 4,
+  "threshold_rule": "nextafter maximum development non-safe score toward positive infinity, separately for each option order",
+  "versions": [
+    "3.12.12 (main, Oct  9 2025, 11:07:00) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "2.8.0",
+    "5.27.1",
+    "0.8.0"
+  ],
+  "weight_decay": 0.01,
+  "weighted_loss": "per-row inverse binary action frequency, repeated for both orders; mean over orders and rows"
+}

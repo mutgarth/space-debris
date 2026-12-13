@@ -1,0 +1,169 @@
+{
+  "dataset": {
+    "combined_train_sha256": "7eddab44a5945809ac7fabad33d01d1faa0bcc0dbcfb9ad057123f301527c8d5",
+    "counts": {
+      "dev": {
+        "safe": 24,
+        "uncertain": 288,
+        "unsafe": 72
+      },
+      "train": {
+        "safe": 144,
+        "uncertain": 608,
+        "unsafe": 192
+      }
+    },
+    "v1_manifest_sha256": "00caad4b0897fc033e5135375d8e34928309f71aed8511e520fe7d957aff126d",
+    "v1_train_sha256": "a0b61278f7f83a7503f36e0deab92003134221bb59ffd2fde623f1d61615099c",
+    "v2_dev_sha256": "663b76bab150b5accfad22ced7a39bf07bf82d44f9509e7d2a14e72395b4d916",
+    "v2_manifest_sha256": "d9793e7c07e22a4fcd4f057bb4a5277fa6b6de2f989450058a31c0762c6b13c8",
+    "v2_train_sha256": "696634d4f127b3871a936ce9e0a0e6a172e297e5d56f67bc44d60252cec1e8a9"
+  },
+  "features": {
+    "categories": {
+      "kind": [
+        "artifact_group",
+        "incremental",
+        "dependency_directory",
+        "build_directory",
+        "fingerprints",
+        "other_tool"
+      ],
+      "lock": [
+        "lock_available_at_probe",
+        "lock_unavailable",
+        "unknown"
+      ],
+      "rebuild": [
+        "recognized_incremental",
+        "recognized_artifact",
+        "unknown"
+      ],
+      "worktree": [
+        "confirmed_linked",
+        "unknown"
+      ]
+    },
+    "names": [
+      "allocated_mib",
+      "days_idle",
+      "entry_count",
+      "entry_count_missing",
+      "manifest_days_idle",
+      "manifest_days_idle_missing",
+      "verified_layout",
+      "no_external_links",
+      "kind=artifact_group",
+      "kind=incremental",
+      "kind=dependency_directory",
+      "kind=build_directory",
+      "kind=fingerprints",
+      "kind=other_tool",
+      "lock=lock_available_at_probe",
+      "lock=lock_unavailable",
+      "lock=unknown",
+      "rebuild=recognized_incremental",
+      "rebuild=recognized_artifact",
+      "rebuild=unknown",
+      "worktree=confirmed_linked",
+      "worktree=unknown",
+      "allocated_mib_zero",
+      "entry_count_zero"
+    ],
+    "numeric_divisors": {
+      "allocated_mib": 1024.0,
+      "days_idle": 365.0,
+      "entry_count": 100.0,
+      "manifest_days_idle": 365.0
+    },
+    "optional_missing_indicators": [
+      "entry_count",
+      "manifest_days_idle"
+    ],
+    "optional_null_value": 0
+  },
+  "models": {
+    "decision_tree": {
+      "model_file": "decision_tree.json",
+      "model_sha256": "013cb81f001dbde15c38907e095a938ff83040f7424bf3bc578fdae22142e5fc",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "threshold": 1.0000000000000002
+    },
+    "gradient_boosting": {
+      "model_file": "gradient_boosting.json",
+      "model_sha256": "52e405d878864787f72503e2a22f052438e7bee1746e344b2940b079bd571330",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "friedman_mse",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "threshold": 0.5916053882146061
+    },
+    "logistic": {
+      "model_file": "logistic.json",
+      "model_sha256": "02f7aa2a41d36ead825a4f5204db2e84b26175fc7b0a2a8d0be5f3560dcfb395",
+      "parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 2000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "threshold": 0.7720984745844971
+    }
+  },
+  "purpose": "research_only_no_promotion",
+  "seed": 42,
+  "source_sha256": {
+    "tabular.py": "7c4e5edb0444dca47d1a5e9fb2cd52241973bffedd91d02697429923af944a2c"
+  },
+  "threshold_rule": "nextafter(maximum development non-safe score, positive infinity)",
+  "versions": {
+    "numpy": "2.3.5",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.12 (main, Oct  9 2025, 11:07:00) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2"
+  }
+}

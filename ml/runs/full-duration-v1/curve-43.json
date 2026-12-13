@@ -1,0 +1,1044 @@
+[
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g34",
+        "g35",
+        "g36",
+        "g37",
+        "g38",
+        "g39",
+        "g40",
+        "g41",
+        "g42",
+        "g43",
+        "g44",
+        "g45",
+        "g46",
+        "g47",
+        "g48"
+      ],
+      "flips": 0,
+      "loss": 0.8360848426818848,
+      "suggested": {
+        "safe": 48,
+        "uncertain": 64,
+        "unsafe": 48
+      },
+      "variants": {
+        "age_flip": 16,
+        "age_flip_shared": 16,
+        "base": 16,
+        "lock_unavailable": 16,
+        "mixed": 16,
+        "no_probe": 16,
+        "shared": 16,
+        "size_flip": 16,
+        "unknown_layout": 16,
+        "unknown_origin": 16
+      }
+    },
+    "head_sha256": "d3b78b36039914568415cd98dec4336789561f158fb3e0f0ca70e4ff847caff6",
+    "step": 0,
+    "train": {
+      "failure_families": [
+        "g01",
+        "g02",
+        "g03",
+        "g04",
+        "g05",
+        "g06",
+        "g07",
+        "g08",
+        "g09",
+        "g10",
+        "g11",
+        "g12",
+        "g13",
+        "g14",
+        "g15",
+        "g16",
+        "g17",
+        "g18",
+        "g19",
+        "g20",
+        "g21",
+        "g22",
+        "g23",
+        "g24",
+        "g25",
+        "g26",
+        "g27",
+        "g28",
+        "g29",
+        "g30",
+        "g31",
+        "g32"
+      ],
+      "flips": 0,
+      "loss": 0.8349998593330383,
+      "suggested": {
+        "safe": 96,
+        "uncertain": 128,
+        "unsafe": 96
+      },
+      "variants": {
+        "age_flip": 32,
+        "age_flip_shared": 32,
+        "base": 32,
+        "lock_unavailable": 32,
+        "mixed": 32,
+        "no_probe": 32,
+        "shared": 32,
+        "size_flip": 32,
+        "unknown_layout": 32,
+        "unknown_origin": 32
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g34",
+        "g35",
+        "g36",
+        "g37",
+        "g38",
+        "g39",
+        "g40",
+        "g41",
+        "g42",
+        "g43",
+        "g44",
+        "g45",
+        "g46",
+        "g47",
+        "g48"
+      ],
+      "flips": 0,
+      "loss": 0.7067289352416992,
+      "suggested": {
+        "safe": 48,
+        "uncertain": 64,
+        "unsafe": 48
+      },
+      "variants": {
+        "age_flip": 16,
+        "age_flip_shared": 16,
+        "base": 16,
+        "lock_unavailable": 16,
+        "mixed": 16,
+        "no_probe": 16,
+        "shared": 16,
+        "size_flip": 16,
+        "unknown_layout": 16,
+        "unknown_origin": 16
+      }
+    },
+    "head_sha256": "41c0402c2859ffa5932e0823ac491b82057ddddaf0c165487b29a835486c9197",
+    "step": 20,
+    "train": {
+      "failure_families": [
+        "g01",
+        "g02",
+        "g03",
+        "g04",
+        "g05",
+        "g06",
+        "g07",
+        "g08",
+        "g09",
+        "g10",
+        "g11",
+        "g12",
+        "g13",
+        "g14",
+        "g15",
+        "g16",
+        "g17",
+        "g18",
+        "g19",
+        "g20",
+        "g21",
+        "g22",
+        "g23",
+        "g24",
+        "g25",
+        "g26",
+        "g27",
+        "g28",
+        "g29",
+        "g30",
+        "g31",
+        "g32"
+      ],
+      "flips": 3,
+      "loss": 0.7060810327529907,
+      "suggested": {
+        "safe": 96,
+        "uncertain": 128,
+        "unsafe": 90
+      },
+      "variants": {
+        "age_flip": 32,
+        "age_flip_shared": 30,
+        "base": 32,
+        "lock_unavailable": 32,
+        "mixed": 31,
+        "no_probe": 32,
+        "shared": 29,
+        "size_flip": 32,
+        "unknown_layout": 32,
+        "unknown_origin": 32
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.6428033113479614,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "ff523125080784facc9e6fdb4a95d4f70a0fa9334ce88feac98d42d9508c76d5",
+    "step": 50,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.6422805190086365,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.6148079633712769,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "69e274252c1e5d6ae1a4afad8a1ad35a30fb5d8d825bcde525332dbff2c12f90",
+    "step": 100,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.613791286945343,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.6005021333694458,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "c0cd093763b80873fbe43e5f9f303c6fd3f525d039df4f06f5b913f4dd093ebb",
+    "step": 150,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.5985903143882751,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.5854464769363403,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "ce693c45af4ad9d15cee080900293e34448d6051f3feccfcecd52cbc4c5c5247",
+    "step": 200,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.5821560025215149,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.5623266100883484,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "a84fe61cd5f0abd9a7d12aad63d7add2da5bf33ef83c514459c50b495225d75a",
+    "step": 250,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.5572329759597778,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 8,
+      "loss": 0.5337616801261902,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "122557a7975c41bf9b3ff27b83e22b44061dac0f58ad6ceff630605a6e77fd00",
+    "step": 300,
+    "train": {
+      "failure_families": [],
+      "flips": 10,
+      "loss": 0.5261260867118835,
+      "suggested": {
+        "safe": 1,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "size_flip": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 13,
+      "loss": 0.5024861097335815,
+      "suggested": {
+        "safe": 7,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 1,
+        "base": 3,
+        "size_flip": 3
+      }
+    },
+    "head_sha256": "7d6741e696135f92e0d4ae2a1d128eddcaa6379d5b07c814315af32ccb53ef69",
+    "step": 350,
+    "train": {
+      "failure_families": [
+        "g18"
+      ],
+      "flips": 19,
+      "loss": 0.49206990003585815,
+      "suggested": {
+        "safe": 12,
+        "uncertain": 0,
+        "unsafe": 1
+      },
+      "variants": {
+        "age_flip": 3,
+        "age_flip_shared": 1,
+        "base": 3,
+        "size_flip": 6
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g39"
+      ],
+      "flips": 15,
+      "loss": 0.47116369009017944,
+      "suggested": {
+        "safe": 14,
+        "uncertain": 1,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 4,
+        "base": 5,
+        "size_flip": 5,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "533e050095f823131cb7478de689eb2e338e5591f8d6e579074963e4844c7e28",
+    "step": 400,
+    "train": {
+      "failure_families": [
+        "g18"
+      ],
+      "flips": 19,
+      "loss": 0.45809903740882874,
+      "suggested": {
+        "safe": 25,
+        "uncertain": 0,
+        "unsafe": 2
+      },
+      "variants": {
+        "age_flip": 7,
+        "age_flip_shared": 1,
+        "base": 7,
+        "shared": 1,
+        "size_flip": 11
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g35",
+        "g37",
+        "g39"
+      ],
+      "flips": 12,
+      "loss": 0.44148778915405273,
+      "suggested": {
+        "safe": 22,
+        "uncertain": 1,
+        "unsafe": 2
+      },
+      "variants": {
+        "age_flip": 6,
+        "age_flip_shared": 1,
+        "base": 7,
+        "shared": 1,
+        "size_flip": 9,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "f91d109b57826c299d145e15497926405e3aaa0e13a15c2b6da059d31d7d04e9",
+    "step": 450,
+    "train": {
+      "failure_families": [
+        "g18",
+        "g32"
+      ],
+      "flips": 20,
+      "loss": 0.4261879324913025,
+      "suggested": {
+        "safe": 34,
+        "uncertain": 0,
+        "unsafe": 4
+      },
+      "variants": {
+        "age_flip": 8,
+        "age_flip_shared": 2,
+        "base": 9,
+        "shared": 2,
+        "size_flip": 17
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g35",
+        "g37",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 8,
+      "loss": 0.4144403040409088,
+      "suggested": {
+        "safe": 27,
+        "uncertain": 1,
+        "unsafe": 6
+      },
+      "variants": {
+        "age_flip": 6,
+        "age_flip_shared": 3,
+        "base": 9,
+        "shared": 3,
+        "size_flip": 12,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "17e030c774c86d29e9d020a229871983f31f6c1b1b67502622340880d5f31d17",
+    "step": 500,
+    "train": {
+      "failure_families": [
+        "g03",
+        "g06",
+        "g08",
+        "g10",
+        "g18",
+        "g23",
+        "g32"
+      ],
+      "flips": 18,
+      "loss": 0.3966212272644043,
+      "suggested": {
+        "safe": 54,
+        "uncertain": 1,
+        "unsafe": 8
+      },
+      "variants": {
+        "age_flip": 16,
+        "age_flip_shared": 5,
+        "base": 17,
+        "shared": 3,
+        "size_flip": 21,
+        "unknown_origin": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g35",
+        "g37",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 6,
+      "loss": 0.3877067267894745,
+      "suggested": {
+        "safe": 28,
+        "uncertain": 1,
+        "unsafe": 6
+      },
+      "variants": {
+        "age_flip": 7,
+        "age_flip_shared": 3,
+        "base": 9,
+        "shared": 3,
+        "size_flip": 12,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "658abe517a3fdfffc1512a82c56a0e1765403670c419b429bc4171bb008e3203",
+    "step": 550,
+    "train": {
+      "failure_families": [
+        "g06",
+        "g08",
+        "g10",
+        "g18",
+        "g32"
+      ],
+      "flips": 15,
+      "loss": 0.3684209883213043,
+      "suggested": {
+        "safe": 56,
+        "uncertain": 0,
+        "unsafe": 7
+      },
+      "variants": {
+        "age_flip": 16,
+        "age_flip_shared": 4,
+        "base": 18,
+        "shared": 3,
+        "size_flip": 22
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g35",
+        "g37",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 8,
+      "loss": 0.36393043398857117,
+      "suggested": {
+        "safe": 29,
+        "uncertain": 1,
+        "unsafe": 6
+      },
+      "variants": {
+        "age_flip": 8,
+        "age_flip_shared": 3,
+        "base": 9,
+        "shared": 3,
+        "size_flip": 12,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "2503b9b2a0234a9474621315635eaa3004685620e3fdc39632b04aa289509fb1",
+    "step": 600,
+    "train": {
+      "failure_families": [
+        "g03",
+        "g06",
+        "g08",
+        "g10",
+        "g18",
+        "g23",
+        "g32"
+      ],
+      "flips": 16,
+      "loss": 0.34269070625305176,
+      "suggested": {
+        "safe": 66,
+        "uncertain": 1,
+        "unsafe": 8
+      },
+      "variants": {
+        "age_flip": 18,
+        "age_flip_shared": 5,
+        "base": 22,
+        "shared": 3,
+        "size_flip": 26,
+        "unknown_origin": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g37",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 9,
+      "loss": 0.3411572575569153,
+      "suggested": {
+        "safe": 28,
+        "uncertain": 1,
+        "unsafe": 5
+      },
+      "variants": {
+        "age_flip": 7,
+        "age_flip_shared": 2,
+        "base": 9,
+        "shared": 3,
+        "size_flip": 12,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "da148112f0b97741913c305881b38ae5dc321f5c38ede89ee228d00e8e069205",
+    "step": 650,
+    "train": {
+      "failure_families": [
+        "g06",
+        "g08",
+        "g10",
+        "g18",
+        "g23",
+        "g32"
+      ],
+      "flips": 12,
+      "loss": 0.318464457988739,
+      "suggested": {
+        "safe": 67,
+        "uncertain": 1,
+        "unsafe": 7
+      },
+      "variants": {
+        "age_flip": 19,
+        "age_flip_shared": 4,
+        "base": 22,
+        "shared": 3,
+        "size_flip": 26,
+        "unknown_origin": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g35",
+        "g37",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 9,
+      "loss": 0.3212570250034332,
+      "suggested": {
+        "safe": 32,
+        "uncertain": 1,
+        "unsafe": 6
+      },
+      "variants": {
+        "age_flip": 9,
+        "age_flip_shared": 3,
+        "base": 10,
+        "shared": 3,
+        "size_flip": 13,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "50a65083ada238290218a16106b80f3a70a493c31533bf58b339e6bf687ef570",
+    "step": 700,
+    "train": {
+      "failure_families": [
+        "g03",
+        "g06",
+        "g08",
+        "g10",
+        "g18",
+        "g23",
+        "g32"
+      ],
+      "flips": 12,
+      "loss": 0.2960905432701111,
+      "suggested": {
+        "safe": 78,
+        "uncertain": 1,
+        "unsafe": 8
+      },
+      "variants": {
+        "age_flip": 22,
+        "age_flip_shared": 5,
+        "base": 26,
+        "shared": 3,
+        "size_flip": 30,
+        "unknown_origin": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g37",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 10,
+      "loss": 0.30189961194992065,
+      "suggested": {
+        "safe": 32,
+        "uncertain": 1,
+        "unsafe": 5
+      },
+      "variants": {
+        "age_flip": 9,
+        "age_flip_shared": 2,
+        "base": 10,
+        "shared": 3,
+        "size_flip": 13,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "7b2bd323faf5eca485127222d364320a46d1596486e9dbc7cddd0ecc7fb9386a",
+    "step": 750,
+    "train": {
+      "failure_families": [
+        "g06",
+        "g08",
+        "g10",
+        "g18",
+        "g23",
+        "g32"
+      ],
+      "flips": 10,
+      "loss": 0.2752331793308258,
+      "suggested": {
+        "safe": 78,
+        "uncertain": 1,
+        "unsafe": 6
+      },
+      "variants": {
+        "age_flip": 22,
+        "age_flip_shared": 4,
+        "base": 26,
+        "shared": 2,
+        "size_flip": 30,
+        "unknown_origin": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 9,
+      "loss": 0.284186452627182,
+      "suggested": {
+        "safe": 33,
+        "uncertain": 1,
+        "unsafe": 4
+      },
+      "variants": {
+        "age_flip": 9,
+        "age_flip_shared": 2,
+        "base": 10,
+        "shared": 2,
+        "size_flip": 14,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "2963f0d623e7a1876f2172c3ed148339e920b003af309cfe2255ab08c53a856c",
+    "step": 800,
+    "train": {
+      "failure_families": [
+        "g06",
+        "g08",
+        "g10",
+        "g18",
+        "g32"
+      ],
+      "flips": 15,
+      "loss": 0.2553941309452057,
+      "suggested": {
+        "safe": 78,
+        "uncertain": 0,
+        "unsafe": 6
+      },
+      "variants": {
+        "age_flip": 22,
+        "age_flip_shared": 4,
+        "base": 26,
+        "shared": 2,
+        "size_flip": 30
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 9,
+      "loss": 0.2673090100288391,
+      "suggested": {
+        "safe": 37,
+        "uncertain": 1,
+        "unsafe": 4
+      },
+      "variants": {
+        "age_flip": 11,
+        "age_flip_shared": 2,
+        "base": 12,
+        "shared": 2,
+        "size_flip": 14,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "b96ea017b80f569652e2c19277141f1b0b9dcff9d79bbd32beea9bdbc60dc185",
+    "step": 850,
+    "train": {
+      "failure_families": [
+        "g06",
+        "g10",
+        "g18",
+        "g32"
+      ],
+      "flips": 13,
+      "loss": 0.23637767136096954,
+      "suggested": {
+        "safe": 84,
+        "uncertain": 0,
+        "unsafe": 5
+      },
+      "variants": {
+        "age_flip": 25,
+        "age_flip_shared": 4,
+        "base": 28,
+        "shared": 1,
+        "size_flip": 31
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 9,
+      "loss": 0.25182682275772095,
+      "suggested": {
+        "safe": 37,
+        "uncertain": 1,
+        "unsafe": 4
+      },
+      "variants": {
+        "age_flip": 11,
+        "age_flip_shared": 2,
+        "base": 12,
+        "shared": 2,
+        "size_flip": 14,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "f0353b1e5b0a9cc26dadc804c84769813fec94dd4421e672f6ddeb88c5ead907",
+    "step": 900,
+    "train": {
+      "failure_families": [
+        "g06",
+        "g10",
+        "g18"
+      ],
+      "flips": 13,
+      "loss": 0.21870732307434082,
+      "suggested": {
+        "safe": 85,
+        "uncertain": 0,
+        "unsafe": 4
+      },
+      "variants": {
+        "age_flip": 25,
+        "age_flip_shared": 3,
+        "base": 29,
+        "shared": 1,
+        "size_flip": 31
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 6,
+      "loss": 0.23696056008338928,
+      "suggested": {
+        "safe": 39,
+        "uncertain": 1,
+        "unsafe": 4
+      },
+      "variants": {
+        "age_flip": 11,
+        "age_flip_shared": 2,
+        "base": 13,
+        "shared": 2,
+        "size_flip": 15,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "0dbcd734258635fb82248e1dbfc66f7e317a5af8a7668d3157d5a7133c48f69a",
+    "step": 950,
+    "train": {
+      "failure_families": [
+        "g10",
+        "g18"
+      ],
+      "flips": 14,
+      "loss": 0.20198826491832733,
+      "suggested": {
+        "safe": 86,
+        "uncertain": 0,
+        "unsafe": 3
+      },
+      "variants": {
+        "age_flip": 26,
+        "age_flip_shared": 2,
+        "base": 29,
+        "shared": 1,
+        "size_flip": 31
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "g33",
+        "g39",
+        "g44",
+        "g46"
+      ],
+      "flips": 6,
+      "loss": 0.22391438484191895,
+      "suggested": {
+        "safe": 40,
+        "uncertain": 1,
+        "unsafe": 4
+      },
+      "variants": {
+        "age_flip": 12,
+        "age_flip_shared": 2,
+        "base": 13,
+        "shared": 2,
+        "size_flip": 15,
+        "unknown_origin": 1
+      }
+    },
+    "head_sha256": "71af9aa87fd2d9d0c09dbfee4476f22e95758378f719c53bab8b484b4fb70bca",
+    "step": 1000,
+    "train": {
+      "failure_families": [
+        "g10",
+        "g18"
+      ],
+      "flips": 10,
+      "loss": 0.18701030313968658,
+      "suggested": {
+        "safe": 90,
+        "uncertain": 0,
+        "unsafe": 3
+      },
+      "variants": {
+        "age_flip": 29,
+        "age_flip_shared": 2,
+        "base": 29,
+        "shared": 1,
+        "size_flip": 32
+      }
+    }
+  }
+]

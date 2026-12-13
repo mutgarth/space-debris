@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 445" role="img">
+<title>Validation loss and safe recovery by weighting strategy</title>
+<rect width="860" height="445" fill="#fafbfd"/>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#233445">
+<text x="30" y="28" fill="#233445" text-anchor="start" font-size="18">Cargo v2   /   Seed 42</text>
+<text x="273" y="28" fill="#116c65" text-anchor="start" font-size="13">Training loss</text>
+<text x="410" y="28" fill="#4557ae" text-anchor="start" font-size="13">Development loss</text>
+<text x="580" y="28" fill="#116c65" text-anchor="start" font-size="13">Safe suggested</text>
+<text x="718" y="28" fill="#b44338" text-anchor="start" font-size="13">Unsafe + uncertain</text>
+<text x="60" y="62" fill="#233445" text-anchor="start" font-size="17">Standard</text>
+<text x="60" y="88" fill="#233445" text-anchor="start" font-size="13">Unweighted cross-entropy</text>
+<path d="M60 218h350" stroke="#dae1e9"/>
+<text x="53" y="223" fill="#233445" text-anchor="end" font-size="13">0</text>
+<path d="M60 158.0h350" stroke="#dae1e9"/>
+<text x="53" y="163.0" fill="#233445" text-anchor="end" font-size="13">0.5</text>
+<path d="M60 98h350" stroke="#dae1e9"/>
+<text x="53" y="103" fill="#233445" text-anchor="end" font-size="13">1</text>
+<text x="60.0" y="237" fill="#233445" text-anchor="middle" font-size="13">0</text>
+<text x="147.5" y="237" fill="#233445" text-anchor="middle" font-size="13">250</text>
+<text x="235.0" y="237" fill="#233445" text-anchor="middle" font-size="13">500</text>
+<text x="322.5" y="237" fill="#233445" text-anchor="middle" font-size="13">750</text>
+<text x="410.0" y="237" fill="#233445" text-anchor="middle" font-size="13">1000</text>
+<polyline points="60.0,107.92 67.0,132.27 77.5,146.35 95.0,156.05 112.5,162.22 130.0,165.23 147.5,166.39 165.0,166.93 182.5,167.41 200.0,168.08 217.5,169.00 235.0,170.16 252.5,171.49 270.0,172.89 287.5,174.31 305.0,175.67 322.5,176.98 340.0,178.27 357.5,179.47 375.0,180.64 392.5,181.72 410.0,182.78" fill="none" stroke="#116c65" stroke-width="2.5" />
+<polyline points="60.0,102.80 67.0,131.87 77.5,149.60 95.0,163.10 112.5,172.98 130.0,179.05 147.5,182.13 165.0,183.29 182.5,183.74 200.0,184.02 217.5,184.26 235.0,184.57 252.5,185.12 270.0,186.00 287.5,186.21 305.0,187.58 322.5,188.02 340.0,189.23 357.5,190.03 375.0,190.41 392.5,191.06 410.0,192.02" fill="none" stroke="#4557ae" stroke-width="2.5" stroke-dasharray="6 3"/>
+<text x="60" y="270" fill="#233445" text-anchor="start" font-size="13">Share suggested on development at 0.5</text>
+<path d="M60 400h350" stroke="#dae1e9"/>
+<text x="53" y="405" fill="#233445" text-anchor="end" font-size="13">0%</text>
+<path d="M60 340.0h350" stroke="#dae1e9"/>
+<text x="53" y="345.0" fill="#233445" text-anchor="end" font-size="13">50%</text>
+<path d="M60 280h350" stroke="#dae1e9"/>
+<text x="53" y="285" fill="#233445" text-anchor="end" font-size="13">100%</text>
+<text x="60.0" y="419" fill="#233445" text-anchor="middle" font-size="13">0</text>
+<text x="147.5" y="419" fill="#233445" text-anchor="middle" font-size="13">250</text>
+<text x="235.0" y="419" fill="#233445" text-anchor="middle" font-size="13">500</text>
+<text x="322.5" y="419" fill="#233445" text-anchor="middle" font-size="13">750</text>
+<text x="410.0" y="419" fill="#233445" text-anchor="middle" font-size="13">1000</text>
+<polyline points="60.0,280.00 67.0,280.00 77.5,400.00 95.0,400.00 112.5,400.00 130.0,400.00 147.5,400.00 165.0,400.00 182.5,400.00 200.0,400.00 217.5,400.00 235.0,400.00 252.5,400.00 270.0,400.00 287.5,400.00 305.0,400.00 322.5,400.00 340.0,400.00 357.5,400.00 375.0,395.00 392.5,395.00 410.0,395.00" fill="none" stroke="#116c65" stroke-width="2.5" />
+<polyline points="60.0,280.00 67.0,281.00 77.5,400.00 95.0,400.00 112.5,400.00 130.0,400.00 147.5,400.00 165.0,400.00 182.5,400.00 200.0,400.00 217.5,400.00 235.0,400.00 252.5,400.00 270.0,400.00 287.5,400.00 305.0,400.00 322.5,400.00 340.0,400.00 357.5,400.00 375.0,400.00 392.5,399.67 410.0,399.33" fill="none" stroke="#b44338" stroke-width="2.5" stroke-dasharray="6 3"/>
+<text x="475" y="62" fill="#233445" text-anchor="start" font-size="17">Weighted</text>
+<text x="475" y="88" fill="#233445" text-anchor="start" font-size="13">Unweighted cross-entropy</text>
+<path d="M475 218h350" stroke="#dae1e9"/>
+<text x="468" y="223" fill="#233445" text-anchor="end" font-size="13">0</text>
+<path d="M475 158.0h350" stroke="#dae1e9"/>
+<text x="468" y="163.0" fill="#233445" text-anchor="end" font-size="13">0.5</text>
+<path d="M475 98h350" stroke="#dae1e9"/>
+<text x="468" y="103" fill="#233445" text-anchor="end" font-size="13">1</text>
+<text x="475.0" y="237" fill="#233445" text-anchor="middle" font-size="13">0</text>
+<text x="562.5" y="237" fill="#233445" text-anchor="middle" font-size="13">250</text>
+<text x="650.0" y="237" fill="#233445" text-anchor="middle" font-size="13">500</text>
+<text x="737.5" y="237" fill="#233445" text-anchor="middle" font-size="13">750</text>
+<text x="825.0" y="237" fill="#233445" text-anchor="middle" font-size="13">1000</text>
+<polyline points="475.0,107.92 482.0,130.79 492.5,133.21 510.0,134.68 527.5,135.46 545.0,137.02 562.5,138.13 580.0,140.35 597.5,142.52 615.0,144.47 632.5,147.97 650.0,150.97 667.5,154.75 685.0,156.96 702.5,158.68 720.0,161.98 737.5,164.12 755.0,163.78 772.5,168.14 790.0,170.94 807.5,169.67 825.0,172.31" fill="none" stroke="#116c65" stroke-width="2.5" />
+<polyline points="475.0,102.80 482.0,130.02 492.5,132.68 510.0,134.25 527.5,134.80 545.0,136.16 562.5,136.78 580.0,138.59 597.5,140.21 615.0,141.48 632.5,144.74 650.0,147.45 667.5,151.28 685.0,153.22 702.5,154.58 720.0,158.17 737.5,160.29 755.0,159.21 772.5,164.42 790.0,167.63 807.5,165.41 825.0,168.44" fill="none" stroke="#4557ae" stroke-width="2.5" stroke-dasharray="6 3"/>
+<text x="475" y="270" fill="#233445" text-anchor="start" font-size="13">Share suggested on development at 0.5</text>
+<path d="M475 400h350" stroke="#dae1e9"/>
+<text x="468" y="405" fill="#233445" text-anchor="end" font-size="13">0%</text>
+<path d="M475 340.0h350" stroke="#dae1e9"/>
+<text x="468" y="345.0" fill="#233445" text-anchor="end" font-size="13">50%</text>
+<path d="M475 280h350" stroke="#dae1e9"/>
+<text x="468" y="285" fill="#233445" text-anchor="end" font-size="13">100%</text>
+<text x="475.0" y="419" fill="#233445" text-anchor="middle" font-size="13">0</text>
+<text x="562.5" y="419" fill="#233445" text-anchor="middle" font-size="13">250</text>
+<text x="650.0" y="419" fill="#233445" text-anchor="middle" font-size="13">500</text>
+<text x="737.5" y="419" fill="#233445" text-anchor="middle" font-size="13">750</text>
+<text x="825.0" y="419" fill="#233445" text-anchor="middle" font-size="13">1000</text>
+<polyline points="475.0,280.00 482.0,280.00 492.5,285.00 510.0,290.00 527.5,305.00 545.0,310.00 562.5,305.00 580.0,305.00 597.5,300.00 615.0,290.00 632.5,290.00 650.0,285.00 667.5,285.00 685.0,285.00 702.5,285.00 720.0,285.00 737.5,285.00 755.0,280.00 772.5,280.00 790.0,280.00 807.5,280.00 825.0,280.00" fill="none" stroke="#116c65" stroke-width="2.5" />
+<polyline points="475.0,280.00 482.0,280.00 492.5,315.33 510.0,341.00 527.5,346.00 545.0,353.00 562.5,350.67 580.0,353.00 597.5,351.67 615.0,351.00 632.5,355.67 650.0,357.67 667.5,362.00 685.0,364.33 702.5,364.33 720.0,369.00 737.5,369.67 755.0,368.33 772.5,373.00 790.0,375.33 807.5,373.33 825.0,374.33" fill="none" stroke="#b44338" stroke-width="2.5" stroke-dasharray="6 3"/>
+<text x="430" y="440" fill="#233445" text-anchor="middle" font-size="13">Full-batch updates</text>
+</g></svg>

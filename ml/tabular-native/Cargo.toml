@@ -1,0 +1,12 @@
+[package]
+name = "cargo-classifier-bench"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[profile.release]
+strip = true

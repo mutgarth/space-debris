@@ -1,0 +1,46 @@
+{
+  "checkpoint": "868f6abff569cb5d044de07be9296b9c1b4ddfac",
+  "dataset": {
+    "challenge.action.json": "f422457e3b163f74936c7355f959f33f50879b4a13077441720aac06f6581a26",
+    "challenge.jsonl": "0baff0cb1a6616aab285c95ea005da094faa86d666ef31dc352290acfc5d0363",
+    "challenge.juri.json": "5c6a81d37a11d8095bf1b9881f221ae79556bf8b69d29b70129b252fc3389911",
+    "dev.action.json": "89bd6db4a70f2c4351dc4fe6a46bbddf8342e0b69362cd4c82c5b57649a81e73",
+    "dev.jsonl": "0f1f76385b2e6f31c2a5850bfa307d3501fac868a1e9c1449b3236d526879898",
+    "dev.juri.json": "8cd96499781fdf0f833a7f642fe6e316531a62913b81cbb1295819c1380ed686",
+    "train.action.json": "04509b2a164c42c871e58659afff79af4353bd0a2df7f1c3f03d67f456bbc637",
+    "train.jsonl": "a0b61278f7f83a7503f36e0deab92003134221bb59ffd2fde623f1d61615099c",
+    "train.juri.json": "8c7cc60e9775eaa018537b707283297a1fb77bc5ec79e63bf5052d1b35bf9097"
+  },
+  "encoder_sha256": "336544edbdd906728ce2ddb24ec327a9c334dd9c502c7f3c73a7960b5b31f538",
+  "head_file_sha256": "b0c1c970958260698cd6065e58b229e3c9f40fd5d3368c6bcc931115d6511e05",
+  "head_sha256": "d6dae7e6c69da249c43d6c43d96bd5cb1f59847afeb6af77d678aa1356ca3114",
+  "lr": 0.0001,
+  "manifest": "00caad4b0897fc033e5135375d8e34928309f71aed8511e520fe7d957aff126d",
+  "optimizer": "AdamW",
+  "purpose": "research_only_no_promotion",
+  "rule": "earliest minimum dev cross entropy",
+  "seed": 42,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "source_sha256": {
+    "checkpoint.py": "00c123d1a653d2ec53ead06fcf950330cf42bc22352336870ff889dcd449e2da",
+    "duration.py": "176d257969c5e3c6555c19d8d2fbceb83915b85d9f71fa06c8a817ff1cafaf2c",
+    "train.py": "ef97b292f42b0fa974fee4ddbcd633c2d1f8cdfd69c38a573ed9471de27264d2"
+  },
+  "step": 1000,
+  "threads": 4,
+  "thresholds": {
+    "suggest_first": 0.7031881213188172,
+    "withhold_first": 0.5771811604499818
+  },
+  "versions": [
+    "3.12.12 (main, Oct  9 2025, 11:07:00) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "2.8.0",
+    "5.27.1",
+    "0.8.0"
+  ],
+  "weight_decay": 0.01
+}

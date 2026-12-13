@@ -1,0 +1,899 @@
+[
+  {
+    "dev": {
+      "failure_families": [
+        "dev-000",
+        "dev-001",
+        "dev-002",
+        "dev-003",
+        "dev-004",
+        "dev-005",
+        "dev-006",
+        "dev-007",
+        "dev-008",
+        "dev-009",
+        "dev-010",
+        "dev-011",
+        "dev-012",
+        "dev-013",
+        "dev-014",
+        "dev-015",
+        "dev-016",
+        "dev-017",
+        "dev-018",
+        "dev-019",
+        "dev-020",
+        "dev-021",
+        "dev-022",
+        "dev-023"
+      ],
+      "flips": 0,
+      "loss": 0.9600233435630798,
+      "suggested": {
+        "safe": 24,
+        "uncertain": 288,
+        "unsafe": 72
+      },
+      "variants": {
+        "ambiguous_build": 24,
+        "ambiguous_fingerprints": 24,
+        "base": 24,
+        "layout_and_unavailable_lock": 24,
+        "layout_unknown": 24,
+        "lock_unavailable": 24,
+        "lock_unknown": 24,
+        "missing_count": 24,
+        "mixed_directory": 24,
+        "rebuild_conflict": 24,
+        "rebuild_unknown": 24,
+        "shared": 24,
+        "shared_zero_count": 24,
+        "zero_count": 24,
+        "zero_count_unknown_rebuild": 24,
+        "zero_size": 24
+      }
+    },
+    "head_sha256": "d3b78b36039914568415cd98dec4336789561f158fb3e0f0ca70e4ff847caff6",
+    "step": 0,
+    "train": {
+      "failure_families": [
+        "g01",
+        "g02",
+        "g03",
+        "g04",
+        "g05",
+        "g06",
+        "g07",
+        "g08",
+        "g09",
+        "g10",
+        "g11",
+        "g12",
+        "g13",
+        "g14",
+        "g15",
+        "g16",
+        "g17",
+        "g18",
+        "g19",
+        "g20",
+        "g21",
+        "g22",
+        "g23",
+        "g24",
+        "g25",
+        "g26",
+        "g27",
+        "g28",
+        "g29",
+        "g30",
+        "g31",
+        "g32",
+        "train-000",
+        "train-001",
+        "train-002",
+        "train-003",
+        "train-004",
+        "train-005",
+        "train-006",
+        "train-007",
+        "train-008",
+        "train-009",
+        "train-010",
+        "train-011",
+        "train-012",
+        "train-013",
+        "train-014",
+        "train-015",
+        "train-016",
+        "train-017",
+        "train-018",
+        "train-019",
+        "train-020",
+        "train-021",
+        "train-022",
+        "train-023",
+        "train-024",
+        "train-025",
+        "train-026",
+        "train-027",
+        "train-028",
+        "train-029",
+        "train-030",
+        "train-031",
+        "train-032",
+        "train-033",
+        "train-034",
+        "train-035",
+        "train-036",
+        "train-037",
+        "train-038",
+        "train-039",
+        "train-040",
+        "train-041",
+        "train-042",
+        "train-043",
+        "train-044",
+        "train-045",
+        "train-046",
+        "train-047"
+      ],
+      "flips": 0,
+      "loss": 0.9173578023910522,
+      "suggested": {
+        "safe": 144,
+        "uncertain": 608,
+        "unsafe": 192
+      },
+      "variants": {
+        "age_flip": 32,
+        "age_flip_shared": 32,
+        "ambiguous_build": 48,
+        "ambiguous_fingerprints": 48,
+        "base": 80,
+        "layout_unknown": 48,
+        "lock_unavailable": 80,
+        "lock_unknown": 48,
+        "missing_count": 48,
+        "mixed": 32,
+        "mixed_directory": 48,
+        "no_probe": 32,
+        "rebuild_conflict": 48,
+        "rebuild_unknown": 48,
+        "shared": 80,
+        "size_flip": 32,
+        "unknown_layout": 32,
+        "unknown_origin": 32,
+        "zero_count": 48,
+        "zero_size": 48
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "dev-000",
+        "dev-001",
+        "dev-002",
+        "dev-003",
+        "dev-004",
+        "dev-005",
+        "dev-006",
+        "dev-007",
+        "dev-008",
+        "dev-009",
+        "dev-010",
+        "dev-011",
+        "dev-012",
+        "dev-013",
+        "dev-014",
+        "dev-015",
+        "dev-016",
+        "dev-017",
+        "dev-018",
+        "dev-019",
+        "dev-020",
+        "dev-021",
+        "dev-022",
+        "dev-023"
+      ],
+      "flips": 2,
+      "loss": 0.7159475684165955,
+      "suggested": {
+        "safe": 24,
+        "uncertain": 288,
+        "unsafe": 68
+      },
+      "variants": {
+        "ambiguous_build": 24,
+        "ambiguous_fingerprints": 24,
+        "base": 24,
+        "layout_and_unavailable_lock": 24,
+        "layout_unknown": 24,
+        "lock_unavailable": 24,
+        "lock_unknown": 24,
+        "missing_count": 24,
+        "mixed_directory": 24,
+        "rebuild_conflict": 24,
+        "rebuild_unknown": 24,
+        "shared": 23,
+        "shared_zero_count": 21,
+        "zero_count": 24,
+        "zero_count_unknown_rebuild": 24,
+        "zero_size": 24
+      }
+    },
+    "head_sha256": "11ff46499e5ef9aa0f7cc775539d0fd847651905da61d59b53e7d6ba1fc1816c",
+    "step": 20,
+    "train": {
+      "failure_families": [
+        "g01",
+        "g02",
+        "g03",
+        "g04",
+        "g05",
+        "g06",
+        "g07",
+        "g08",
+        "g09",
+        "g10",
+        "g11",
+        "g12",
+        "g13",
+        "g14",
+        "g15",
+        "g16",
+        "g17",
+        "g18",
+        "g19",
+        "g20",
+        "g21",
+        "g22",
+        "g23",
+        "g24",
+        "g25",
+        "g26",
+        "g27",
+        "g28",
+        "g29",
+        "g30",
+        "g31",
+        "g32",
+        "train-000",
+        "train-001",
+        "train-002",
+        "train-003",
+        "train-004",
+        "train-005",
+        "train-006",
+        "train-007",
+        "train-008",
+        "train-009",
+        "train-010",
+        "train-011",
+        "train-012",
+        "train-013",
+        "train-014",
+        "train-015",
+        "train-016",
+        "train-017",
+        "train-018",
+        "train-019",
+        "train-020",
+        "train-021",
+        "train-022",
+        "train-023",
+        "train-024",
+        "train-025",
+        "train-026",
+        "train-027",
+        "train-028",
+        "train-029",
+        "train-030",
+        "train-031",
+        "train-032",
+        "train-033",
+        "train-034",
+        "train-035",
+        "train-036",
+        "train-037",
+        "train-038",
+        "train-039",
+        "train-040",
+        "train-041",
+        "train-042",
+        "train-043",
+        "train-044",
+        "train-045",
+        "train-046",
+        "train-047"
+      ],
+      "flips": 10,
+      "loss": 0.71291583776474,
+      "suggested": {
+        "safe": 144,
+        "uncertain": 602,
+        "unsafe": 181
+      },
+      "variants": {
+        "age_flip": 32,
+        "age_flip_shared": 29,
+        "ambiguous_build": 48,
+        "ambiguous_fingerprints": 48,
+        "base": 80,
+        "layout_unknown": 46,
+        "lock_unavailable": 80,
+        "lock_unknown": 47,
+        "missing_count": 47,
+        "mixed": 31,
+        "mixed_directory": 48,
+        "no_probe": 32,
+        "rebuild_conflict": 47,
+        "rebuild_unknown": 48,
+        "shared": 73,
+        "size_flip": 32,
+        "unknown_layout": 32,
+        "unknown_origin": 32,
+        "zero_count": 47,
+        "zero_size": 48
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.5605881810188293,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "d7f1bd37ff63e67d175ac8e69d4eeacd1776ae7e94febde78e0098f0f16d06e6",
+    "step": 50,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.5900030136108398,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.4436904489994049,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "33daf7b993a2bb725fc9b7044ed1d85de37e972ced8e4f0c152c5e0790de00e4",
+    "step": 100,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.506990373134613,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.3623531758785248,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "42a971f2b3127844d9e1cf4da37f8245dcfc4f10968e7aa1cb47fddf84669704",
+    "step": 150,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.45780280232429504,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.31606900691986084,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "45fc7284a9153556200e1b8ef9d1f90819463f6299651ed56c58e70668932177",
+    "step": 200,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.43632078170776367,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2947802245616913,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "a68a70cbcf07cc9509e49101ae40a03ed973dcff4e8d4918966c969f23361cd4",
+    "step": 250,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.4285140633583069,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.28721845149993896,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "c2dd87f3988aa7950b98e8ec42299040d36739940181ef4ef3736e8f1b7dfe81",
+    "step": 300,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.4245578944683075,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2847466766834259,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "776f57b6cd1c97aea6f13c136908ec9742387624f854cdcb91d4394c29fd6dd6",
+    "step": 350,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.4202844202518463,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2823473811149597,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "f374146c7b8f423cc8cfb379a1e4aaf988bc28dc64a7a4d0232428db78dd559e",
+    "step": 400,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.41430795192718506,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2801685035228729,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "361869d8ff2193723aac75b68085c344cc85124c2665443e829be9a317658d08",
+    "step": 450,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.4059563875198364,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2748062312602997,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "4edf88f4c210d9dd24fbbd0f4d89a7f1a2eee648d936dd27879e24957bd33ed4",
+    "step": 500,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.3959546387195587,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2701862156391144,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "08cb14ead9035c685bf6f7e9a38e75cc734e1b9a1774c739c4ab85939868c034",
+    "step": 550,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.3846140503883362,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2649141848087311,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "582b71037e54c0b5b93b55b1ee3708810a323f2d0f091efa94a83884c9ca2827",
+    "step": 600,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.37291476130485535,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2590680718421936,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "d88c94c4f5f425e70fc7fd8117a279a09a0121de5dceae5b06afd087309122a1",
+    "step": 650,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.36130690574645996,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.2550390362739563,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "b2f7b1f649268573d6191b2b818de01360f5b046507c33f4edd7afad92adc61f",
+    "step": 700,
+    "train": {
+      "failure_families": [],
+      "flips": 0,
+      "loss": 0.3500147759914398,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 1,
+      "loss": 0.24693000316619873,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "155e1245b2c1fc7c469361b5f588bb0a079f462d6e129c03c847351bc7cc867a",
+    "step": 750,
+    "train": {
+      "failure_families": [],
+      "flips": 4,
+      "loss": 0.3392757773399353,
+      "suggested": {
+        "safe": 1,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 2,
+      "loss": 0.23739881813526154,
+      "suggested": {
+        "safe": 0,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {}
+    },
+    "head_sha256": "852aa0ffa1eb0a72b831bd3e8468ed2f904bcf0dce02d8b52942e3d8280c0ab7",
+    "step": 800,
+    "train": {
+      "failure_families": [],
+      "flips": 7,
+      "loss": 0.32943490147590637,
+      "suggested": {
+        "safe": 2,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 1,
+        "base": 1
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 1,
+      "loss": 0.237555131316185,
+      "suggested": {
+        "safe": 1,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "base": 1
+      }
+    },
+    "head_sha256": "bf0fc618421c77c3a2c8be071f7df674996ef9296bd4f0b93ac2594390bfd5c8",
+    "step": 850,
+    "train": {
+      "failure_families": [],
+      "flips": 9,
+      "loss": 0.31973379850387573,
+      "suggested": {
+        "safe": 5,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 2,
+        "base": 1,
+        "size_flip": 2
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [],
+      "flips": 4,
+      "loss": 0.2301844209432602,
+      "suggested": {
+        "safe": 1,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "base": 1
+      }
+    },
+    "head_sha256": "b21d123465b6d47ef226899248ce1f8b1f547d0776933b6c3a4976aeebfad01a",
+    "step": 900,
+    "train": {
+      "failure_families": [],
+      "flips": 9,
+      "loss": 0.31041276454925537,
+      "suggested": {
+        "safe": 10,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 3,
+        "base": 5,
+        "size_flip": 2
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "dev-001",
+        "dev-005"
+      ],
+      "flips": 2,
+      "loss": 0.22589540481567383,
+      "suggested": {
+        "safe": 1,
+        "uncertain": 2,
+        "unsafe": 0
+      },
+      "variants": {
+        "base": 1,
+        "rebuild_conflict": 2
+      }
+    },
+    "head_sha256": "6f0f97414986627613f861b8e775df0784483464cc2c7d3124df262b6fa8d56d",
+    "step": 950,
+    "train": {
+      "failure_families": [],
+      "flips": 12,
+      "loss": 0.30177947878837585,
+      "suggested": {
+        "safe": 12,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 4,
+        "base": 5,
+        "size_flip": 3
+      }
+    }
+  },
+  {
+    "dev": {
+      "failure_families": [
+        "dev-001",
+        "dev-005"
+      ],
+      "flips": 2,
+      "loss": 0.21680845320224762,
+      "suggested": {
+        "safe": 1,
+        "uncertain": 2,
+        "unsafe": 0
+      },
+      "variants": {
+        "base": 1,
+        "rebuild_conflict": 2
+      }
+    },
+    "head_sha256": "c1e6d74fe07aa6aadf9747a435920e0a46c09d7517573758d1ba642d8e77189b",
+    "step": 1000,
+    "train": {
+      "failure_families": [],
+      "flips": 10,
+      "loss": 0.29337772727012634,
+      "suggested": {
+        "safe": 14,
+        "uncertain": 0,
+        "unsafe": 0
+      },
+      "variants": {
+        "age_flip": 4,
+        "base": 7,
+        "size_flip": 3
+      }
+    }
+  }
+]

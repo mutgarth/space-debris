@@ -1,0 +1,20 @@
+/target
+
+# Local build and development files
+**/target/
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.DS_Store
+.env
+.env.*
+*.p12
+*.p8
+*.key
+
+# Private machine-specific cleanup notes and scan histories
+/docs/cleanup-field-guide.md
+decisions.json
+shadow-comparisons.json
+eval-cases.json

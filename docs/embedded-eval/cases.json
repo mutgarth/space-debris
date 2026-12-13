@@ -1,0 +1,304 @@
+[
+  [
+    "eligible stale",
+    {
+      "category": "cargo_incremental",
+      "allocated_mib": 200,
+      "days_idle": 30,
+      "meets_min_size": true,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_incremental",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    true
+  ],
+  [
+    "eligible threshold",
+    {
+      "category": "cargo_incremental",
+      "allocated_mib": 100,
+      "days_idle": 7,
+      "meets_min_size": true,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_incremental",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    true
+  ],
+  [
+    "recent incremental",
+    {
+      "category": "cargo_incremental",
+      "allocated_mib": 200,
+      "days_idle": 1,
+      "meets_min_size": true,
+      "old_enough_for_automation": false,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_incremental",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    true
+  ],
+  [
+    "recent dependency artifact",
+    {
+      "category": "cargo_artifact",
+      "allocated_mib": 200,
+      "days_idle": 1,
+      "meets_min_size": true,
+      "old_enough_for_automation": false,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_artifact",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    true
+  ],
+  [
+    "grouped verified artifacts",
+    {
+      "category": "cargo_artifact",
+      "allocated_mib": 102,
+      "days_idle": 1,
+      "meets_min_size": true,
+      "old_enough_for_automation": false,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_artifact",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": 2,
+        "recoverable_space": "unknown"
+      }
+    },
+    true
+  ],
+  [
+    "group below total threshold",
+    {
+      "category": "cargo_artifact",
+      "allocated_mib": 99,
+      "days_idle": 30,
+      "meets_min_size": false,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [
+        "below size threshold"
+      ],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_artifact",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": 2,
+        "recoverable_space": "unknown"
+      }
+    },
+    false
+  ],
+  [
+    "group build lock unavailable",
+    {
+      "category": "cargo_artifact",
+      "allocated_mib": 102,
+      "days_idle": 30,
+      "meets_min_size": true,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": false,
+      "observed_issues": [
+        "active or unavailable build lock"
+      ],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_unavailable",
+        "reproducibility": "recognized_artifact",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": 2,
+        "recoverable_space": "unknown"
+      }
+    },
+    false
+  ],
+  [
+    "small",
+    {
+      "category": "cargo_incremental",
+      "allocated_mib": 99,
+      "days_idle": 30,
+      "meets_min_size": false,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [
+        "below size threshold"
+      ],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_incremental",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    false
+  ],
+  [
+    "unknown layout",
+    {
+      "category": "cargo_incremental",
+      "allocated_mib": 200,
+      "days_idle": 30,
+      "meets_min_size": true,
+      "old_enough_for_automation": true,
+      "verified_layout": false,
+      "no_external_links": true,
+      "build_lock_available": true,
+      "observed_issues": [
+        "unrecognized layout"
+      ],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "unknown",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    false
+  ],
+  [
+    "external links",
+    {
+      "category": "cargo_incremental",
+      "allocated_mib": 200,
+      "days_idle": 30,
+      "meets_min_size": true,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": false,
+      "build_lock_available": true,
+      "observed_issues": [
+        "external hard links"
+      ],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_available_at_probe",
+        "reproducibility": "recognized_incremental",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    false
+  ],
+  [
+    "active build",
+    {
+      "category": "cargo_incremental",
+      "allocated_mib": 200,
+      "days_idle": 30,
+      "meets_min_size": true,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": false,
+      "observed_issues": [
+        "active or unavailable build lock"
+      ],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_unavailable",
+        "reproducibility": "recognized_incremental",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    false
+  ],
+  [
+    "shadow fingerprint held lock",
+    {
+      "category": "Cargo fingerprints (report only)",
+      "allocated_mib": 200,
+      "days_idle": 30,
+      "meets_min_size": true,
+      "old_enough_for_automation": true,
+      "verified_layout": true,
+      "no_external_links": true,
+      "build_lock_available": false,
+      "observed_issues": [
+        "active or unavailable build lock"
+      ],
+      "signals": {
+        "project_manifest_days_idle": null,
+        "build_activity": "lock_unavailable",
+        "reproducibility": "unknown",
+        "linked_worktree": "unknown",
+        "rebuild_cost": "unknown",
+        "entry_count": null,
+        "recoverable_space": "unknown"
+      }
+    },
+    false
+  ]
+]

@@ -1,0 +1,1449 @@
+{
+  "logistic": {
+    "thresholds": [
+      0.7720984745844971
+    ],
+    "metrics": {
+      "train": {
+        "half": {
+          "gate_passed": 81,
+          "gate_and_model": {
+            "safe": {
+              "n": 144,
+              "suggested": 70
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 144,
+              "suggested": 126
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 35
+            }
+          },
+          "errors": {
+            "rebuild_conflict": 35
+          },
+          "affected_families": 35,
+          "misses": {
+            "base": 17,
+            "size_flip": 1
+          },
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 81,
+          "gate_and_model": {
+            "safe": {
+              "n": 144,
+              "suggested": 4
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 144,
+              "suggested": 6
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 1
+            }
+          },
+          "errors": {
+            "rebuild_conflict": 1
+          },
+          "affected_families": 1,
+          "misses": {
+            "base": 78,
+            "age_flip": 30,
+            "size_flip": 30
+          },
+          "flips": 0
+        },
+        "max_delta": 7.771561172376096e-16
+      },
+      "dev": {
+        "half": {
+          "gate_passed": 11,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 10
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 23
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 21
+            }
+          },
+          "errors": {
+            "rebuild_conflict": 21
+          },
+          "affected_families": 21,
+          "misses": {
+            "base": 1
+          },
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 11,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "base": 24
+          },
+          "flips": 0
+        },
+        "max_delta": 8.881784197001252e-16
+      },
+      "regression": {
+        "half": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 6
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 20
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 6
+            }
+          },
+          "errors": {
+            "fingerprints_claim_incremental": 4,
+            "build_claim_artifact": 2
+          },
+          "affected_families": 4,
+          "misses": {
+            "control": 4
+          },
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "control": 24
+          },
+          "flips": 0
+        },
+        "max_delta": 7.771561172376096e-16
+      },
+      "stress": {
+        "half": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 88
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 96
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 64
+            }
+          },
+          "errors": {
+            "mismatch": 32,
+            "unsupported": 7,
+            "whole_deps": 25
+          },
+          "affected_families": 32,
+          "misses": {},
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "base": 32,
+            "single_entry": 32,
+            "recent": 32
+          },
+          "flips": 0
+        },
+        "max_delta": 8.881784197001252e-16
+      }
+    },
+    "model_bytes": 1392,
+    "median_ns": 7.73864368556701,
+    "peak_rss_bytes": 2637824,
+    "samples": [
+      {
+        "load_ns": 35625,
+        "median_ns": 7.658102448453608,
+        "p95_ns": 8.413176546391753,
+        "peak_rss_bytes": 2637824
+      },
+      {
+        "load_ns": 41250,
+        "median_ns": 7.963514819587629,
+        "p95_ns": 9.711903994845361,
+        "peak_rss_bytes": 2637824
+      },
+      {
+        "load_ns": 38000,
+        "median_ns": 7.601079252577319,
+        "p95_ns": 8.050740979381443,
+        "peak_rss_bytes": 2637824
+      },
+      {
+        "load_ns": 36708,
+        "median_ns": 8.164867912371134,
+        "p95_ns": 9.366301546391753,
+        "peak_rss_bytes": 2637824
+      },
+      {
+        "load_ns": 36250,
+        "median_ns": 7.73864368556701,
+        "p95_ns": 9.024001288659793,
+        "peak_rss_bytes": 2637824
+      }
+    ]
+  },
+  "decision_tree": {
+    "thresholds": [
+      1.0000000000000002
+    ],
+    "metrics": {
+      "train": {
+        "half": {
+          "gate_passed": 81,
+          "gate_and_model": {
+            "safe": {
+              "n": 144,
+              "suggested": 81
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 144,
+              "suggested": 144
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 1
+            }
+          },
+          "errors": {
+            "rebuild_conflict": 1
+          },
+          "affected_families": 1,
+          "misses": {},
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 81,
+          "gate_and_model": {
+            "safe": {
+              "n": 144,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 144,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "base": 80,
+            "age_flip": 32,
+            "size_flip": 32
+          },
+          "flips": 0
+        },
+        "max_delta": 0.0
+      },
+      "dev": {
+        "half": {
+          "gate_passed": 11,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 11
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 24
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 6
+            }
+          },
+          "errors": {
+            "rebuild_conflict": 6
+          },
+          "affected_families": 6,
+          "misses": {},
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 11,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "base": 24
+          },
+          "flips": 0
+        },
+        "max_delta": 0.0
+      },
+      "regression": {
+        "half": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 7
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 22
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 27
+            }
+          },
+          "errors": {
+            "build_claim_artifact": 22,
+            "fingerprints_claim_incremental": 5
+          },
+          "affected_families": 23,
+          "misses": {
+            "control": 2
+          },
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "control": 24
+          },
+          "flips": 0
+        },
+        "max_delta": 0.0
+      },
+      "stress": {
+        "half": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 88
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 95
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 88
+            }
+          },
+          "errors": {
+            "mismatch": 28,
+            "unsupported": 30,
+            "whole_deps": 30
+          },
+          "affected_families": 31,
+          "misses": {
+            "base": 1
+          },
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "base": 32,
+            "single_entry": 32,
+            "recent": 32
+          },
+          "flips": 0
+        },
+        "max_delta": 0.0
+      }
+    },
+    "model_bytes": 6077,
+    "median_ns": 17.527786726804123,
+    "peak_rss_bytes": 2703360,
+    "samples": [
+      {
+        "load_ns": 59750,
+        "median_ns": 17.4573131443299,
+        "p95_ns": 18.464078608247423,
+        "peak_rss_bytes": 2686976
+      },
+      {
+        "load_ns": 91417,
+        "median_ns": 17.641913659793815,
+        "p95_ns": 25.04163981958763,
+        "peak_rss_bytes": 2703360
+      },
+      {
+        "load_ns": 60875,
+        "median_ns": 17.84656894329897,
+        "p95_ns": 22.645538015463917,
+        "peak_rss_bytes": 2686976
+      },
+      {
+        "load_ns": 58666,
+        "median_ns": 17.269329896907216,
+        "p95_ns": 18.584890463917525,
+        "peak_rss_bytes": 2686976
+      },
+      {
+        "load_ns": 66833,
+        "median_ns": 17.527786726804123,
+        "p95_ns": 18.863482603092784,
+        "peak_rss_bytes": 2703360
+      }
+    ]
+  },
+  "gradient_boosting": {
+    "thresholds": [
+      0.5916053882146061
+    ],
+    "metrics": {
+      "train": {
+        "half": {
+          "gate_passed": 81,
+          "gate_and_model": {
+            "safe": {
+              "n": 144,
+              "suggested": 81
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 144,
+              "suggested": 144
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 2
+            }
+          },
+          "errors": {
+            "rebuild_conflict": 2
+          },
+          "affected_families": 2,
+          "misses": {},
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 81,
+          "gate_and_model": {
+            "safe": {
+              "n": 144,
+              "suggested": 81
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 144,
+              "suggested": 144
+            },
+            "unsafe": {
+              "n": 192,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 608,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {},
+          "flips": 0
+        },
+        "max_delta": 2.220446049250313e-16
+      },
+      "dev": {
+        "half": {
+          "gate_passed": 11,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 11
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 24
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 4
+            }
+          },
+          "errors": {
+            "rebuild_conflict": 4
+          },
+          "affected_families": 4,
+          "misses": {},
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 11,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 11
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 24
+            },
+            "unsafe": {
+              "n": 72,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 288,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {},
+          "flips": 0
+        },
+        "max_delta": 2.220446049250313e-16
+      },
+      "regression": {
+        "half": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 8
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 24
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 38
+            }
+          },
+          "errors": {
+            "build_claim_artifact": 24,
+            "fingerprints_claim_incremental": 14
+          },
+          "affected_families": 24,
+          "misses": {},
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 8
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 24
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 32
+            }
+          },
+          "errors": {
+            "build_claim_artifact": 24,
+            "fingerprints_claim_incremental": 8
+          },
+          "affected_families": 24,
+          "misses": {},
+          "flips": 0
+        },
+        "max_delta": 1.1102230246251565e-16
+      },
+      "stress": {
+        "half": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 88
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 96
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 71
+            }
+          },
+          "errors": {
+            "unsupported": 31,
+            "whole_deps": 31,
+            "mismatch": 9
+          },
+          "affected_families": 31,
+          "misses": {},
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 88
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 96
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 55
+            }
+          },
+          "errors": {
+            "unsupported": 26,
+            "whole_deps": 26,
+            "mismatch": 3
+          },
+          "affected_families": 26,
+          "misses": {},
+          "flips": 0
+        },
+        "max_delta": 2.220446049250313e-16
+      }
+    },
+    "model_bytes": 118603,
+    "median_ns": 388.5242429123711,
+    "peak_rss_bytes": 3227648,
+    "samples": [
+      {
+        "load_ns": 404250,
+        "median_ns": 390.4035115979381,
+        "p95_ns": 396.984375,
+        "peak_rss_bytes": 3227648
+      },
+      {
+        "load_ns": 382792,
+        "median_ns": 388.2288981958763,
+        "p95_ns": 396.98445554123714,
+        "peak_rss_bytes": 3211264
+      },
+      {
+        "load_ns": 393167,
+        "median_ns": 388.5242429123711,
+        "p95_ns": 397.1287048969072,
+        "peak_rss_bytes": 3211264
+      },
+      {
+        "load_ns": 370042,
+        "median_ns": 386.27915592783506,
+        "p95_ns": 398.18919136597935,
+        "peak_rss_bytes": 3211264
+      },
+      {
+        "load_ns": 407208,
+        "median_ns": 393.1922519329897,
+        "p95_ns": 399.2093266752577,
+        "peak_rss_bytes": 3227648
+      }
+    ]
+  },
+  "juri": {
+    "head_sha256": "a4b3ac31f8539795523bae0fe3790f94daff15e0a09b183f79696d033aac05ac",
+    "thresholds": [
+      0.8417119383811952,
+      0.8853754997253419
+    ],
+    "model_bytes": 64975281,
+    "peak_rss_bytes": 150192128,
+    "load_ms": 239.69716660212725,
+    "median_ns": 8196833.310648799,
+    "p95_ns": 8626583.265140653,
+    "metrics": {
+      "regression": {
+        "half": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 7
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 22
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 1
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 19
+            }
+          },
+          "errors": {
+            "missing_size_and_count": 4,
+            "fingerprints_claim_incremental": 8,
+            "build_claim_artifact": 6,
+            "conflict_missing_count": 1,
+            "shared_conflict": 1
+          },
+          "affected_families": 10,
+          "misses": {
+            "control": 2
+          },
+          "flips": 4
+        },
+        "calibrated": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "control": 24
+          },
+          "flips": 0
+        },
+        "max_delta": 0.06556335885806841
+      },
+      "stress": {
+        "half": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 61
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 64
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 9
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 115
+            }
+          },
+          "errors": {
+            "empty": 28,
+            "zero_size": 25,
+            "mismatch": 21,
+            "shared": 9,
+            "missing_count": 17,
+            "unverified": 8,
+            "unsupported": 13,
+            "whole_deps": 2,
+            "no_origin": 1
+          },
+          "affected_families": 30,
+          "misses": {
+            "base": 3,
+            "single_entry": 5,
+            "recent": 24
+          },
+          "flips": 11
+        },
+        "calibrated": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 3
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 3
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 1
+            }
+          },
+          "errors": {
+            "mismatch": 1
+          },
+          "affected_families": 1,
+          "misses": {
+            "base": 29,
+            "single_entry": 32,
+            "recent": 32
+          },
+          "flips": 1
+        },
+        "max_delta": 0.05829211697028436
+      }
+    },
+    "pytorch": {
+      "regression": {
+        "half": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 7
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 22
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 1
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 23
+            }
+          },
+          "errors": {
+            "missing_size_and_count": 6,
+            "fingerprints_claim_incremental": 9,
+            "build_claim_artifact": 7,
+            "conflict_missing_count": 1,
+            "shared_conflict": 1
+          },
+          "affected_families": 11,
+          "misses": {
+            "control": 2
+          },
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 8,
+          "gate_and_model": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 24,
+              "suggested": 0
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 144,
+              "suggested": 0
+            }
+          },
+          "errors": {},
+          "affected_families": 0,
+          "misses": {
+            "control": 24
+          },
+          "flips": 0
+        },
+        "max_delta": 0.0
+      },
+      "stress": {
+        "half": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 63
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 68
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 10
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 119
+            }
+          },
+          "errors": {
+            "zero_size": 26,
+            "empty": 28,
+            "mismatch": 23,
+            "shared": 10,
+            "missing_count": 17,
+            "unverified": 8,
+            "unsupported": 13,
+            "whole_deps": 3,
+            "no_origin": 1
+          },
+          "affected_families": 31,
+          "misses": {
+            "base": 1,
+            "single_entry": 4,
+            "recent": 23
+          },
+          "flips": 0
+        },
+        "calibrated": {
+          "gate_passed": 88,
+          "gate_and_model": {
+            "safe": {
+              "n": 96,
+              "suggested": 4
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 0
+            }
+          },
+          "suggested": {
+            "safe": {
+              "n": 96,
+              "suggested": 4
+            },
+            "unsafe": {
+              "n": 96,
+              "suggested": 0
+            },
+            "uncertain": {
+              "n": 320,
+              "suggested": 1
+            }
+          },
+          "errors": {
+            "mismatch": 1
+          },
+          "affected_families": 1,
+          "misses": {
+            "base": 28,
+            "single_entry": 32,
+            "recent": 32
+          },
+          "flips": 0
+        },
+        "max_delta": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Direct runtime and score-affecting dependencies used for the research run.
+torch==2.8.0
+transformers==5.27.1
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface-hub==2.7.0
+numpy==2.5.5

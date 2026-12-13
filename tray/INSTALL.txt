@@ -1,0 +1,30 @@
+
+Space Debris for macOS
+
+Use macOS 14 or newer on a Mac matching the archive architecture.
+The Rust scanner is inside the app. No Rust, Python or Swift tools are needed
+to run it. Decisions require a separate local Ollama server on 127.0.0.1:11434
+with qwen2.5:3b installed by default. Nothing is downloaded by the app.
+
+1. For upgrades, pause scheduled scans before quitting the old menu. Keep
+   a backup of the old application. Replace the entire app, without merging
+   its contents. Both versions share reports, settings and schedules.
+   If upgrading from a source install, the existing scanner job may still
+   point to ~/.local/bin. Pause it, then start report-only scans from the
+   new app. Do not run both menu apps at once.
+2. Move Space Debris.app to Applications or your home Applications folder.
+   Open it and click the orbital icon in the menu bar. Select Scan now.
+   The first manual scan only reports candidates. If a safety check fails,
+   nothing new is approved. See Scan details to inspect skipped items.
+3. From the ellipsis menu select Start background scans (report only) for a
+   30-minute schedule on a new installation. The scanner runs at login. Add
+   the menu app to Login Items separately if desired. Quitting the menu does
+   not stop scheduled scans. Existing schedules, including YOLO, persist.
+4. Clean moves the selected verified outputs to Trash after fresh checks.
+   Clean All requests confirmation. YOLO is optional and may move eligible
+   old incremental caches automatically. Moving files to Trash does not
+   itself reclaim the space. Rebuilding may take longer.
+
+To uninstall, pause background scans, quit the menu, remove any Login Item,
+then remove the app. Reports and configuration remain in your home folder.
+This archive does not replace or remove an older command-line installation.

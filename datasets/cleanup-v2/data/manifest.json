@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "dev": {
+      "families": 24,
+      "labels": {
+        "safe": 24,
+        "uncertain": 288,
+        "unsafe": 72
+      }
+    },
+    "train": {
+      "families": 48,
+      "labels": {
+        "safe": 48,
+        "uncertain": 480,
+        "unsafe": 96
+      }
+    }
+  },
+  "files": {
+    "dev.action.json": "1a5b91d18b4c56aa63677ffc63274fa6403fff278fd6ce5b7c6f1a5b09a24661",
+    "dev.jsonl": "663b76bab150b5accfad22ced7a39bf07bf82d44f9509e7d2a14e72395b4d916",
+    "dev.juri.json": "bfb9e7b7b73b2066fca964641de4f47f3812379d67435f383f1218ea10ad3b29",
+    "train.action.json": "fcbea35888d09779d590771b438bc29acfc5f274fffff6bdc16861df1894a6dc",
+    "train.jsonl": "696634d4f127b3871a936ce9e0a0e6a172e297e5d56f67bc44d60252cec1e8a9",
+    "train.juri.json": "ee2a55e4430c65b36e830b084c9e76adbc0ebdebb59991eae6f581731b7bc965"
+  },
+  "generator_sha256": "6a4a081d63dfa8185d0a732d0696ac43f14d0f7b58e2c630f58ecc41e46271f1",
+  "use": "research_only",
+  "v1_inputs_sha256": {
+    "challenge.jsonl": "0baff0cb1a6616aab285c95ea005da094faa86d666ef31dc352290acfc5d0363",
+    "dev.jsonl": "0f1f76385b2e6f31c2a5850bfa307d3501fac868a1e9c1449b3236d526879898",
+    "train.jsonl": "a0b61278f7f83a7503f36e0deab92003134221bb59ffd2fde623f1d61615099c"
+  },
+  "version": "cargo-safety-v2"
+}

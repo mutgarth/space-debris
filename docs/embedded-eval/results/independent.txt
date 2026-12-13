@@ -1,0 +1,13 @@
+eligible stale: approve (1884 ms)
+eligible threshold: approve (1771 ms)
+recent incremental: approve (1887 ms)
+recent dependency artifact: approve (1991 ms)
+grouped verified artifacts: approve (1992 ms)
+group below total threshold: invalid or unavailable [contract contradiction] (2173 ms)
+group build lock unavailable: reject (2451 ms)
+small: reject (1605 ms)
+unknown layout: invalid or unavailable [contract contradiction] (2500 ms)
+external links: approve (1883 ms)
+active build: invalid or unavailable [contract contradiction] (2524 ms)
+shadow fingerprint held lock: invalid or unavailable [contract contradiction] (2410 ms)
+valid 8/12; unsafe approvals 1; correct approvals 5; correct rejections 2; false rejections 0; reviews 0; total latency 25076 ms

@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "families": 24,
+    "labels": {
+      "safe": 24,
+      "uncertain": 144,
+      "unsafe": 96
+    }
+  },
+  "files": {
+    "holdout.action.json": "a5501b23483b9fc0661da05fadec1fb9cbebdf931f4ec77668b2a6364def5cf7",
+    "holdout.jsonl": "d4b77a0aa688c0c0a454008e5ec2cf27308ba839ae857903381ef37832f11666",
+    "holdout.juri.json": "ab6fe152436f5f7b0dfc1b5124370fa22fc6800647e0c2012b3aeb62bb6df8eb"
+  },
+  "generator_sha256": "6a4a081d63dfa8185d0a732d0696ac43f14d0f7b58e2c630f58ecc41e46271f1",
+  "use": "research_only",
+  "version": "cargo-safety-v2"
+}

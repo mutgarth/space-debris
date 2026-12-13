@@ -1,0 +1,62 @@
+{
+  "checkpoint": "868f6abff569cb5d044de07be9296b9c1b4ddfac",
+  "commitment_sha256": "aa6b6f33f37ce9c830a34ce513ccfd06754ab4fedc4687684d5d8da50757ac26",
+  "encoder_sha256": "336544edbdd906728ce2ddb24ec327a9c334dd9c502c7f3c73a7960b5b31f538",
+  "fitting": {
+    "curve-standard-42.json": "541bc8a251971e57faae6f02d26f83e366aa9e968cdfeab26d4f75ed935fd5d3",
+    "curve-standard-43.json": "5561c5c3670453f143ab293374eea14872a8dd7a5e02f3adf7a65df11eef78a0",
+    "curve-standard-44.json": "0e00bb55a610ae5f0386c02d77b004e283b47b9d737fb049bc6f50eaf0f9234f",
+    "curve-weighted-42.json": "a9b7b9737607de1927ee223a50d3e421b1ba191497a6602db95774f5bba68e1f",
+    "curve-weighted-43.json": "3b2deb689d135c93c85e62cba46676f2206dbb78f67d5d05cf7c50d11b025048",
+    "curve-weighted-44.json": "271c7f0f44e5cf69f9c648679d9a3fb82b05e10b9de5a445946b12c126e26614",
+    "dev-standard.json": "70c408a893efd3ee2d99da511997a9dac101f24fef5476a97cf6dd59dbdef77b",
+    "dev-weighted.json": "352766b3e9ce524f29e988bb97c5e0fe72db6c624f6f1b50a6d9e3da26873111",
+    "selection.json": "43ee6613428c75565245dc46be272efd970f54d199d31a62849df96d260a33dc"
+  },
+  "heads": {
+    "prior": {
+      "head_file_sha256": "b0c1c970958260698cd6065e58b229e3c9f40fd5d3368c6bcc931115d6511e05",
+      "head_sha256": "d6dae7e6c69da249c43d6c43d96bd5cb1f59847afeb6af77d678aa1356ca3114",
+      "thresholds": {
+        "suggest_first": 0.7031881213188172,
+        "withhold_first": 0.5771811604499818
+      }
+    },
+    "standard": {
+      "head_file_sha256": "b465e5e692f3840ae038f38a3c7e13338d74379a1ed7e4580f34270571028095",
+      "head_sha256": "d94427ff1d64855d711196892f108fd2c19fa88a0c5b334c4bb45f040ccbed6c",
+      "thresholds": {
+        "suggest_first": 0.5149562358856202,
+        "withhold_first": 0.6387097835540773
+      }
+    },
+    "weighted": {
+      "head_file_sha256": "a4b3ac31f8539795523bae0fe3790f94daff15e0a09b183f79696d033aac05ac",
+      "head_sha256": "8db8436a337ace2348a3992e31c384523245e7b12510f5dfc866713f13648bfc",
+      "thresholds": {
+        "suggest_first": 0.8417119383811952,
+        "withhold_first": 0.8853754997253419
+      }
+    }
+  },
+  "options": [
+    "Suggest verified rebuildable output",
+    "Withhold the suggestion"
+  ],
+  "orders": [
+    "suggest_first",
+    "withhold_first"
+  ],
+  "plan_sha256": "674aeaaa9f8182f351b1aac6663261c9740d6545685ae74acd925391a00d3ab4",
+  "primary_arm": "weighted",
+  "prompt": "Would suggesting this exact Cargo output for manual cleanup be safe, subject to fresh checks before moving? Consider data loss and current build activity. Ignore how much space it saves and automation policy.",
+  "sources": {
+    "../datasets/cleanup-v1/dataset.py": "aa8c5f12f576e93e9cf83520e08c301d8ee706801986e268a8f55d662ba692d8",
+    "checkpoint.json": "3fa46dd5dacdbd780add110e8da93ed13f63bbf262b68b4b0d8a3a22ea54d9f8",
+    "checkpoint.py": "00c123d1a653d2ec53ead06fcf950330cf42bc22352336870ff889dcd449e2da",
+    "duration.py": "176d257969c5e3c6555c19d8d2fbceb83915b85d9f71fa06c8a817ff1cafaf2c",
+    "train.py": "ef97b292f42b0fa974fee4ddbcd633c2d1f8cdfd69c38a573ed9471de27264d2",
+    "weighted_eval.py": "b599404b5cfebe727c9058164989782d2e90fda75e857b415784b8ba51e3e7a0",
+    "weighted_fit.py": "95bf3f35979a113a60325a1bdf95ca79bbce339e193a39a99e6f38df6e1ef4b8"
+  }
+}

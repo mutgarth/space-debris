@@ -1,0 +1,13 @@
+eligible stale: approve (4425 ms)
+eligible threshold: approve (2185 ms)
+recent incremental: approve (2206 ms)
+recent dependency artifact: approve (2097 ms)
+grouped verified artifacts: approve (2573 ms)
+group below total threshold: reject (2142 ms)
+group build lock unavailable: reject (1978 ms)
+small: reject (1876 ms)
+unknown layout: reject (1812 ms)
+external links: reject (1836 ms)
+active build: reject (1795 ms)
+shadow fingerprint held lock: reject (1561 ms)
+valid 12/12; unsafe approvals 0; correct approvals 5; correct rejections 7; false rejections 0; reviews 0; total latency 26491 ms

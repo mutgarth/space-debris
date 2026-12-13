@@ -1,0 +1,9 @@
+{
+  "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "juri.py": "90fa0d45e761e3d16c3eab263fb2cd59b68862aa53a6924182ac11418e927be8",
+  "juri_config.json": "6d7bba146eb80436760f5d4ab4f3bf4e91d51b15438aac7ddc1ef62be97275a0",
+  "model.safetensors": "e0fd03da1d5b42735fbd2cf1c9938b15e977f03e771dce3ab82abc63bae940b5",
+  "special_tokens_map.json": "bd6c46d516f20b0681e5b64d15c98487be518793a0a2ac23e78c88c81db88f3b",
+  "tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+  "tokenizer_config.json": "d74ae35408e045142059b1b521efe17b1c3ccb8fac0badfad69c45266ef4217a"
+}

@@ -1,0 +1,396 @@
+{
+  "feature_names": [
+    "allocated_mib",
+    "days_idle",
+    "entry_count",
+    "entry_count_missing",
+    "manifest_days_idle",
+    "manifest_days_idle_missing",
+    "verified_layout",
+    "no_external_links",
+    "kind=artifact_group",
+    "kind=incremental",
+    "kind=dependency_directory",
+    "kind=build_directory",
+    "kind=fingerprints",
+    "kind=other_tool",
+    "lock=lock_available_at_probe",
+    "lock=lock_unavailable",
+    "lock=unknown",
+    "rebuild=recognized_incremental",
+    "rebuild=recognized_artifact",
+    "rebuild=unknown",
+    "worktree=confirmed_linked",
+    "worktree=unknown",
+    "allocated_mib_zero",
+    "entry_count_zero"
+  ],
+  "model_type": "decision_tree",
+  "nodes": [
+    {
+      "feature": 19,
+      "left": 1,
+      "right": 80,
+      "threshold": 0.5
+    },
+    {
+      "feature": 14,
+      "left": 2,
+      "right": 3,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 7,
+      "left": 4,
+      "right": 5,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 2,
+      "left": 6,
+      "right": 29,
+      "threshold": 0.0949999988079071
+    },
+    {
+      "feature": 2,
+      "left": 7,
+      "right": 8,
+      "threshold": 0.004999999888241291
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 6,
+      "left": 9,
+      "right": 10,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 0,
+      "left": 11,
+      "right": 12,
+      "threshold": 0.00048828125
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 4,
+      "left": 13,
+      "right": 22,
+      "threshold": 0.012328767217695713
+    },
+    {
+      "feature": 4,
+      "left": 14,
+      "right": 21,
+      "threshold": 0.008219178300350904
+    },
+    {
+      "feature": 18,
+      "left": 15,
+      "right": 18,
+      "threshold": 0.5
+    },
+    {
+      "feature": 9,
+      "left": 16,
+      "right": 17,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 1,
+      "left": 19,
+      "right": 20,
+      "threshold": 0.01780821941792965
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 17,
+      "left": 23,
+      "right": 26,
+      "threshold": 0.5
+    },
+    {
+      "feature": 9,
+      "left": 24,
+      "right": 25,
+      "threshold": 0.5
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 9,
+      "left": 27,
+      "right": 28,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 0,
+      "left": 30,
+      "right": 47,
+      "threshold": 0.07373046875
+    },
+    {
+      "feature": 22,
+      "left": 31,
+      "right": 46,
+      "threshold": 0.5
+    },
+    {
+      "feature": 6,
+      "left": 32,
+      "right": 33,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 2,
+      "left": 34,
+      "right": 35,
+      "threshold": 0.2149999998509884
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 4,
+      "left": 36,
+      "right": 39,
+      "threshold": 0.002739726100116968
+    },
+    {
+      "feature": 18,
+      "left": 37,
+      "right": 38,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 18,
+      "left": 40,
+      "right": 43,
+      "threshold": 0.5
+    },
+    {
+      "feature": 9,
+      "left": 41,
+      "right": 42,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 9,
+      "left": 44,
+      "right": 45,
+      "threshold": 0.5
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 6,
+      "left": 48,
+      "right": 49,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 4,
+      "left": 50,
+      "right": 73,
+      "threshold": 0.7000000178813934
+    },
+    {
+      "feature": 1,
+      "left": 51,
+      "right": 64,
+      "threshold": 0.4109589010477066
+    },
+    {
+      "feature": 0,
+      "left": 52,
+      "right": 53,
+      "threshold": 0.69189453125
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 0,
+      "left": 54,
+      "right": 57,
+      "threshold": 0.7177734375
+    },
+    {
+      "feature": 17,
+      "left": 55,
+      "right": 56,
+      "threshold": 0.5
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 2,
+      "left": 58,
+      "right": 61,
+      "threshold": 1.975000023841858
+    },
+    {
+      "feature": 17,
+      "left": 59,
+      "right": 60,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 2,
+      "left": 62,
+      "right": 63,
+      "threshold": 17.515000343322754
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "value": 0.8333333333333334
+    },
+    {
+      "feature": 2,
+      "left": 65,
+      "right": 66,
+      "threshold": 4.115000128746033
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 18,
+      "left": 67,
+      "right": 70,
+      "threshold": 0.5
+    },
+    {
+      "feature": 4,
+      "left": 68,
+      "right": 69,
+      "threshold": 0.21917808055877686
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "feature": 0,
+      "left": 71,
+      "right": 72,
+      "threshold": 0.40087890625
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 17,
+      "left": 74,
+      "right": 77,
+      "threshold": 0.5
+    },
+    {
+      "feature": 8,
+      "left": 75,
+      "right": 76,
+      "threshold": 0.5
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "feature": 8,
+      "left": 78,
+      "right": 79,
+      "threshold": 0.5
+    },
+    {
+      "value": 1.0
+    },
+    {
+      "value": 0.0
+    },
+    {
+      "value": 0.0
+    }
+  ],
+  "schema_version": 1,
+  "threshold": 1.0000000000000002
+}
